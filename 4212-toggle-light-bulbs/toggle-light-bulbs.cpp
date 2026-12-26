@@ -3,7 +3,7 @@ public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
         bool arr[101] ={false};
 
-        for(int &bulb : bulbs){
+        for(int bulb : bulbs){
             arr[bulb] = !arr[bulb];
         }
 
