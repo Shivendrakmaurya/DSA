@@ -2,7 +2,6 @@ class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
         unordered_map<string, int> x;
-
         for(string &str : arr){
             x[str]++;
         }
@@ -13,9 +12,7 @@ public:
             if(k == 0){
                 return str;
             }
-
         }
         return "";
     }
-    
 };
